@@ -7,6 +7,10 @@ rgs_value = {
     name     = "Rg-load-2"
     location = "centralindia"
   }
+  rg3 = {
+    name     = "Rg-load-3"
+    location = "centralindia"
+  }
 }
 vnet_value = {
   vnet = {
